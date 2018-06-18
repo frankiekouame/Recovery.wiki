@@ -1,1 +1,1 @@
-[http://www.flibus.com/](http://www.flibus.com/)
+Jeu d'echec (http://www.flibus.com/)
